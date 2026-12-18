@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Dashboard | UyirSanthai</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+Thambi+2:wght@500;700&family=Mukta+Malar:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="customer-dashboard.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="../index.html" class="logo">Uyir<span>Santhai</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="customer-dashboard.html" aria-current="page" class="active">Dashboard</a>
+      <a href="animals.html">Browse animals</a>
+      <a href="my-bookings.html">My bookings</a>
+      <a href="profile.html">Profile</a>
+      <button type="button" id="logoutBtn" class="btn btn-outline">Logout</button>
+    </nav>
+  </header>
+
+  <main class="dash">
+
+    <!-- Welcome -->
+    <section class="welcome">
+      <div>
+        <p class="tamil">வணக்கம்</p>
+        <h1>Welcome, <span id="userName">friend</span></h1>
+        <p class="sub">Showing animals near <strong id="userLocation">your area</strong>.</p>
+      </div>
+      <a href="animals.html" class="btn btn-gold">Browse animals</a>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats" aria-label="Your summary">
+      <div class="stat"><strong id="statUpcoming">0</strong><span>Upcoming pickups</span></div>
+      <div class="stat"><strong id="statPast">0</strong><span>Completed bookings</span></div>
+      <div class="stat"><strong id="statSaved">0</strong><span>Saved animals</span></div>
+    </section>
+
+    <!-- Categories -->
+    <section class="block">
+      <h2>What are you looking for?</h2>
+      <div class="cats">
+        <a class="cat" href="animals.html?type=goat"><strong>Goat</strong><span>ஆடு</span></a>
+        <a class="cat" href="animals.html?type=sheep"><strong>Sheep</strong><span>செம்மறி ஆடு</span></a>
+        <a class="cat" href="animals.html?type=chicken"><strong>Country chicken</strong><span>நாட்டுக் கோழி</span></a>
+        <a class="cat" href="animals.html?type=duck"><strong>Duck</strong><span>வாத்து</span></a>
+        <a class="cat" href="animals.html?type=quail"><strong>Quail</strong><span>காடை</span></a>
+        <a class="cat" href="animals.html?type=turkey"><strong>Turkey</strong><span>வான்கோழி</span></a>
+        <a class="cat" href="animals.html?type=rabbit"><strong>Rabbit</strong><span>முயல்</span></a>
+      </div>
+    </section>
+
+    <!-- Bookings -->
+    <section class="block">
+      <div class="block-head">
+        <h2>My bookings</h2>
+        <a href="my-bookings.html" class="link">See all</a>
+      </div>
+
+      <div id="bookingList" class="booking-list"></div>
+
+      <div id="emptyBookings" class="empty">
+        <p><strong>No bookings yet.</strong></p>
+        <p>Pick an animal, pay a small advance and collect it from the farm.</p>
+        <a href="animals.html" class="btn btn-primary">Find an animal</a>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="block tips">
+      <h2>How booking works</h2>
+      <ol>
+        <li>Choose an animal and check its photos, weight and health details.</li>
+        <li>Pay 20% advance to reserve it.</li>
+        <li>Visit the farm at your pickup time and pay the balance there.</li>
+      </ol>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a href="../index.html" class="logo">Uyir<span>Santhai</span></a>
+      <p>Farm animals straight from the farmer to your family.</p>
+    </div>
+    <p class="copy">© 2026 UyirSanthai.</p>
+  </footer>
+
+  <script src="customer-dashboard.js"></script>
+</body>
+</html>
