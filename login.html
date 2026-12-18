@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UyirSanthai | Buy goats directly from the farmer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Baloo+Thambi+2:wght@500;700&family=Mukta+Malar:wght@400;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <a href="index.html" class="logo">Uyir<span>Santhai</span></a>
+  </header>
+  <main class="auth">
+    <section class="auth-side">
+      <p class="tamil">உயிர் சந்தை</p>
+      <h1>Welcome back</h1>
+      <p>Login to book animals, track your bookings or manage your farm listings.</p>
+      <ul>
+        <li>Pay only a small advance to reserve</li>
+        <li>See photos, weight and health details</li>
+        <li>No brokers, fair price for everyone</li>
+      </ul>
+    </section>
+
+    <section class="auth-card" aria-labelledby="loginTitle">
+      <h2 id="loginTitle">Login</h2>
+
+      <form id="loginForm" novalidate>
+        <fieldset class="roles">
+          <legend>I am a</legend>
+          <label><input type="radio" name="role" value="customer" checked> Customer</label>
+          <label><input type="radio" name="role" value="farmer"> Farmer</label>
+        </fieldset>
+
+        <div class="field">
+          <label for="identity">Username</label>
+          <input id="identity" name="identity" type="text" autocomplete="username" required>
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="pw">
+            <input id="password" name="password" type="password" autocomplete="current-password" minlength="6" required>
+            <button type="button" id="togglePw" aria-label="Show password" aria-pressed="false">Show</button>
+          </div>
+        </div>
+
+        <div class="row-between">
+          <label class="check"><input type="checkbox" name="remember"> Remember me</label>
+          <a href="#" class="link">Forgot password?</a>
+        </div>
+
+        <p id="formMsg" class="msg" role="alert" aria-live="polite"></p>
+
+        <button type="submit" class="btn btn-primary full">Login</button>
+      </form>
+
+      <p class="switch">New to UyirSanthai? <a href="registration.html" class="link">Create an account</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a href="index.html" class="logo">Uyir<span>Santhai</span></a>
+      <p>All animals are straight from the farm to your family.</p>
+    </div>
+    <p class="copy">© 2026 UyirSanthai.</p>
+  </footer>
+  <script src="login.js"></script>
+</body>
+
+</html>
