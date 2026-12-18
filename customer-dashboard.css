@@ -1,0 +1,202 @@
+/* Customer dashboard (needs style.css for colours, header, buttons, footer) */
+.dash {
+    padding: 32px 6% 56px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    background: var(--mist)
+}
+
+.nav a.active {
+    color: var(--leaf);
+    border-bottom: 3px solid var(--gold)
+}
+
+.nav button.btn {
+    min-height: 40px
+}
+
+.welcome {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 32px;
+    border-radius: 16px;
+    background: var(--leaf);
+    color: var(--white)
+}
+
+.welcome .tamil {
+    color: var(--gold)
+}
+
+.welcome h1 {
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+    margin-bottom: 4px
+}
+
+.welcome .sub {
+    margin: 0
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px
+}
+
+.stat {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column
+}
+
+.stat strong {
+    font: 700 2.2rem 'Baloo Thambi 2', sans-serif;
+    color: var(--leaf);
+    line-height: 1.1
+}
+
+.stat span {
+    color: var(--muted)
+}
+
+.block {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 24px
+}
+
+.block h2 {
+    font-size: 1.5rem;
+    margin-bottom: 14px
+}
+
+.block-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px
+}
+
+.cats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 14px
+}
+
+.cat {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 16px;
+    border: 1px solid var(--line);
+    border-left: 5px solid var(--gold);
+    border-radius: 10px;
+    text-decoration: none;
+    background: var(--white)
+}
+
+.cat strong {
+    font-family: 'Baloo Thambi 2', sans-serif;
+    font-size: 1.1rem;
+    color: var(--leaf-dark)
+}
+
+.cat span {
+    color: var(--muted);
+    font-size: .95rem
+}
+
+.cat:hover {
+    background: var(--mist)
+}
+
+.booking-list {
+    display: grid;
+    gap: 12px
+}
+
+.booking {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 4px 16px;
+    align-items: center;
+    padding: 14px 16px;
+    border: 1px solid var(--line);
+    border-radius: 10px
+}
+
+.booking h3 {
+    font-size: 1.1rem
+}
+
+.booking p {
+    margin: 0;
+    color: var(--muted);
+    font-size: .95rem
+}
+
+.status {
+    justify-self: end;
+    background: #e1f0e5;
+    color: #1a4a2e;
+    font-weight: 600;
+    font-size: .85rem;
+    padding: 2px 12px;
+    border-radius: 99px
+}
+
+.status.pending {
+    background: #fdf0cf;
+    color: #6b4a00
+}
+
+.status.done {
+    background: #e6e9e7;
+    color: #35433e
+}
+
+.empty {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 8px 0
+}
+
+.empty p {
+    margin: 0
+}
+
+.empty[hidden] {
+    display: none
+}
+
+.tips ol {
+    margin: 0;
+    padding-left: 22px;
+    display: grid;
+    gap: 6px
+}
+
+@media (max-width:820px) {
+    .welcome {
+        padding: 24px
+    }
+
+    .nav a.active {
+        border-bottom: 0;
+        font-weight: 700
+    }
+
+    .nav button.btn {
+        margin-top: 8px
+    }
+}
