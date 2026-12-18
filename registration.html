@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register | UyirSanthai</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+Thambi+2:wght@500;700&family=Mukta+Malar:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="registration.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="../index.html" class="logo">Uyir<span>Santhai</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="animals.html">Browse animals</a>
+      <a href="../index.html#how">How it works</a>
+      <a href="login.html" class="btn btn-outline">Login</a>
+    </nav>
+  </header>
+
+  <main class="auth">
+    <section class="auth-side">
+      <p class="tamil">உயிர் சந்தை</p>
+      <h1>Join UyirSanthai</h1>
+      <p>Create a free account as a customer to buy, or as a vendor to sell your farm animals directly.</p>
+      <ul>
+        <li>Customers: book animals with a small advance</li>
+        <li>Vendors: list your animals and meet real buyers</li>
+        <li>No brokers, fair price for everyone</li>
+      </ul>
+    </section>
+
+    <section class="auth-card" aria-labelledby="regTitle">
+      <h2 id="regTitle">Create account</h2>
+
+      <form id="registerForm" novalidate>
+        <fieldset class="roles">
+          <legend>I want to register as a</legend>
+          <label><input type="radio" name="role" value="customer" checked> Customer</label>
+          <label><input type="radio" name="role" value="vendor"> Vendor</label>
+        </fieldset>
+
+        <div class="field">
+          <label for="username">Username</label>
+          <input id="username" name="username" type="text" autocomplete="username" minlength="4" maxlength="20" aria-describedby="usernameHint usernameErr" required>
+          <small class="hint" id="usernameHint">4 to 20 characters. Letters, numbers and underscore only.</small>
+          <small class="field-error" id="usernameErr"></small>
+        </div>
+
+        <div class="field">
+          <label for="email">Gmail ID</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="yourname@gmail.com" aria-describedby="emailErr" required>
+          <small class="field-error" id="emailErr"></small>
+        </div>
+
+        <div class="field">
+          <label for="location">Location (city or district)</label>
+          <input id="location" name="location" type="text" list="districts" autocomplete="address-level2" aria-describedby="locationHint locationErr" required>
+          <datalist id="districts">
+            <option>Chennai</option><option>Coimbatore</option><option>Madurai</option>
+            <option>Tiruchirappalli</option><option>Salem</option><option>Tirunelveli</option>
+            <option>Erode</option><option>Vellore</option><option>Thanjavur</option>
+            <option>Tiruppur</option><option>Dindigul</option><option>Kanchipuram</option>
+            <option>Chengalpattu</option><option>Tiruvallur</option><option>Namakkal</option>
+            <option>Karur</option><option>Krishnagiri</option><option>Dharmapuri</option>
+            <option>Theni</option><option>Virudhunagar</option><option>Ramanathapuram</option>
+            <option>Thoothukudi</option><option>Kanyakumari</option><option>Nagapattinam</option>
+            <option>Cuddalore</option><option>Villupuram</option><option>Sivaganga</option>
+            <option>Pudukkottai</option><option>Perambalur</option><option>Ariyalur</option>
+            <option>Tiruvannamalai</option><option>The Nilgiris</option><option>Tenkasi</option>
+            <option>Ranipet</option><option>Tirupathur</option><option>Kallakurichi</option>
+            <option>Mayiladuthurai</option><option>Tiruvarur</option>
+          </datalist>
+          <small class="hint" id="locationHint">Pick from the list or type your own town.</small>
+          <small class="field-error" id="locationErr"></small>
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="pw">
+            <input id="password" name="password" type="password" autocomplete="new-password" minlength="8" aria-describedby="pwHint pwErr" required>
+            <button type="button" id="togglePw" aria-label="Show password" aria-pressed="false">Show</button>
+          </div>
+          <small class="hint" id="pwHint">At least 8 characters, with a letter and a number.</small>
+          <small class="field-error" id="pwErr"></small>
+        </div>
+
+        <div class="field">
+          <label for="confirm">Confirm password</label>
+          <input id="confirm" name="confirm" type="password" autocomplete="new-password" aria-describedby="confirmErr" required>
+          <small class="field-error" id="confirmErr"></small>
+        </div>
+
+        <p id="formMsg" class="msg" role="alert" aria-live="polite"></p>
+
+        <button type="submit" class="btn btn-primary full">Create account</button>
+      </form>
+
+      <p class="switch">Already registered? <a href="login.html" class="link">Login</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a href="../index.html" class="logo">Uyir<span>Santhai</span></a>
+      <p>Farm animals straight from the farmer to your family.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="register.html">Become a seller</a>
+    </nav>
+    <p class="copy">© 2026 UyirSanthai. College project.</p>
+  </footer>
+
+  <script src="registration.js"></script>
+</body>
+</html>
