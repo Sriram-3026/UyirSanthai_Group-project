@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Profile | UyirSanthai</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Baloo+Thambi+2:wght@500;700&family=Mukta+Malar:wght@400;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/profile.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <a href="../index.html" class="logo">Uyir<span>Santhai</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="customer-dashboard.html" id="dashLink">Dashboard</a>
+      <a href="animals.html" data-customer-only>Browse animals</a>
+      <a href="my-bookings.html" data-customer-only>My bookings</a>
+      <a href="profile.html" aria-current="page" class="active">Profile</a>
+      <button type="button" id="logoutBtn" class="btn btn-outline">Logout</button>
+    </nav>
+  </header>
+
+  <main class="profile">
+    <section class="profile-head">
+      <div class="avatar" id="avatar" aria-hidden="true">U</div>
+      <div>
+        <h1 id="headName">My profile</h1>
+        <span class="role-badge" id="roleBadge">Customer</span>
+      </div>
+    </section>
+
+    <p id="updatedMsg" class="banner-ok" role="status" hidden></p>
+
+    <section class="profile-card" aria-labelledby="detailsTitle">
+      <div class="card-top">
+        <h2 id="detailsTitle">Your details</h2>
+        <a href="update-profile.html" class="btn btn-primary">Update profile</a>
+      </div>
+
+      <dl class="details">
+        <div>
+          <dt>Username</dt>
+          <dd id="vUsername"></dd>
+        </div>
+        <div>
+          <dt>Account type</dt>
+          <dd id="vRole"></dd>
+        </div>
+        <div>
+          <dt>Gmail ID</dt>
+          <dd id="vEmail"></dd>
+        </div>
+        <div>
+          <dt>Phone number</dt>
+          <dd id="vPhone"></dd>
+        </div>
+        <div>
+          <dt>Location</dt>
+          <dd id="vLocation"></dd>
+        </div>
+        <div>
+          <dt>Password</dt>
+          <dd>••••••••</dd>
+        </div>
+        <div>
+          <dt>Member since</dt>
+          <dd id="vSince"></dd>
+        </div>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a href="../index.html" class="logo">Uyir<span>Santhai</span></a>
+      <p>All animals are straight from the farm to your family.</p>
+    </div>
+    <p class="copy">© 2026 UyirSanthai.</p>
+  </footer>
+
+  <script src="/js/menu.js"></script>
+  <script src="/js/customer-dashboard.js"></script>
+  <script src="/js/profile.js"></script>
+</body>
+
+</html>

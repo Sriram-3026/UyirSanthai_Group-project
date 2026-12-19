@@ -574,7 +574,11 @@ a {
 
 .switch {
     margin: 20px 0 0;
-    text-align: center
+    text-align: center;
+}
+
+.link{
+    text-decoration: none;
 }
 
 /* Mobile */

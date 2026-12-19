@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Update Profile | UyirSanthai</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Baloo+Thambi+2:wght@500;700&family=Mukta+Malar:wght@400;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/profile.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <a href="../index.html" class="logo">Uyir<span>Santhai</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="customer-dashboard.html" id="dashLink">Dashboard</a>
+      <a href="animals.html" data-customer-only>Browse animals</a>
+      <a href="my-bookings.html" data-customer-only>My bookings</a>
+      <a href="profile.html" aria-current="page" class="active">Profile</a>
+      <button type="button" id="logoutBtn" class="btn btn-outline">Logout</button>
+    </nav>
+  </header>
+
+  <main class="profile">
+    <section class="profile-head">
+      <div class="avatar" id="avatar" aria-hidden="true">U</div>
+      <div>
+        <h1 id="headName">Update profile</h1>
+        <span class="role-badge" id="roleBadge">Customer</span>
+      </div>
+    </section>
+
+    <section class="profile-card" aria-labelledby="detailsTitle">
+      <h2 id="detailsTitle">Edit your details</h2>
+
+      <form id="profileForm" novalidate>
+        <div class="two-col">
+          <div class="field">
+            <label for="username">Username</label>
+            <input id="username" name="username" type="text" autocomplete="username"
+              aria-describedby="usernameHint usernameErr" required>
+            <small class="hint" id="usernameHint">Start with a capital letter, then small letters, numbers or
+              underscore.</small>
+            <small class="field-error" id="usernameErr"></small>
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone number</label>
+            <input id="phone" name="phone" type="tel" inputmode="numeric" maxlength="10" autocomplete="tel-national"
+              placeholder="Not added yet. Enter 10 digits" aria-describedby="phoneErr" required>
+            <small class="field-error" id="phoneErr"></small>
+          </div>
+
+          <div class="field">
+            <label for="email">Gmail ID</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="yourname@gmail.com"
+              aria-describedby="emailErr" required>
+            <small class="field-error" id="emailErr"></small>
+          </div>
+
+          <div class="field">
+            <label for="location">Location (city or district)</label>
+            <input id="location" name="location" type="text" list="districts" autocomplete="address-level2"
+              aria-describedby="locationErr" required>
+            <datalist id="districts"></datalist>
+            <small class="field-error" id="locationErr"></small>
+          </div>
+        </div>
+
+        <h3 class="sub-title">Change password</h3>
+        <p class="hint">Leave these empty if you do not want to change your password.</p>
+
+        <div class="two-col">
+          <div class="field">
+            <label for="currentPw">Current password</label>
+            <div class="pw">
+              <input id="currentPw" name="currentPw" type="password" autocomplete="current-password"
+                aria-describedby="currentErr">
+              <button type="button" data-toggle="currentPw" aria-label="Show current password"
+                aria-pressed="false">Show</button>
+            </div>
+            <small class="field-error" id="currentErr"></small>
+          </div>
+
+          <div class="field">
+            <label for="newPw">New password</label>
+            <div class="pw">
+              <input id="newPw" name="newPw" type="password" autocomplete="new-password"
+                aria-describedby="newHint newErr">
+              <button type="button" data-toggle="newPw" aria-label="Show new password"
+                aria-pressed="false">Show</button>
+            </div>
+            <small class="hint" id="newHint">At least 8 characters, with a letter and a number.</small>
+            <small class="field-error" id="newErr"></small>
+          </div>
+
+          <div class="field">
+            <label for="confirmPw">Confirm new password</label>
+            <div class="pw">
+              <input id="confirmPw" name="confirmPw" type="password" autocomplete="new-password"
+                aria-describedby="confirmErr">
+              <button type="button" data-toggle="confirmPw" aria-label="Show confirm password"
+                aria-pressed="false">Show</button>
+            </div>
+            <small class="field-error" id="confirmErr"></small>
+          </div>
+        </div>
+
+        <p id="formMsg" class="msg" role="alert" aria-live="polite"></p>
+
+        <div class="actions">
+          <button type="submit" class="btn btn-primary" id="saveBtn" disabled>Update profile</button>
+          <a href="profile.html" class="btn btn-outline">Cancel</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a href="../index.html" class="logo">Uyir<span>Santhai</span></a>
+      <p>All animals are straight from the farm to your family.</p>
+    </div>
+    <p class="copy">© 2026 UyirSanthai.</p>
+  </footer>
+
+  <script src="/js/menu.js"></script>
+  <script src="/js/customer-dashboard.js"></script>
+  <script src="/js/update-profile.js"></script>
+</body>
+
+</html>

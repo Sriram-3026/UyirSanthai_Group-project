@@ -1,23 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>UyirSanthai | Buy goats directly from the farmer</title>
+  <title>Login | UyirSanthai</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Baloo+Thambi+2:wght@500;700&family=Mukta+Malar:wght@400;600&display=swap"
-    rel="stylesheet">
-  <link rel="stylesheet" href="login.css">
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+Thambi+2:wght@500;700&family=Mukta+Malar:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/login.css">
 </head>
-
 <body>
 
   <header class="site-header">
-    <a href="index.html" class="logo">Uyir<span>Santhai</span></a>
+    <a href="../index.html" class="logo">Uyir<span>Santhai</span></a>
   </header>
+
   <main class="auth">
     <section class="auth-side">
       <p class="tamil">உயிர் சந்தை</p>
@@ -37,7 +34,7 @@
         <fieldset class="roles">
           <legend>I am a</legend>
           <label><input type="radio" name="role" value="customer" checked> Customer</label>
-          <label><input type="radio" name="role" value="farmer"> Farmer</label>
+          <label><input type="radio" name="role" value="vendor"> Vendor</label>
         </fieldset>
 
         <div class="field">
@@ -55,7 +52,7 @@
 
         <div class="row-between">
           <label class="check"><input type="checkbox" name="remember"> Remember me</label>
-          <a href="#" class="link">Forgot password?</a>
+          <a href="forgot-password.html" class="link">Forgot password?</a>
         </div>
 
         <p id="formMsg" class="msg" role="alert" aria-live="polite"></p>
@@ -63,18 +60,17 @@
         <button type="submit" class="btn btn-primary full">Login</button>
       </form>
 
-      <p class="switch">New to UyirSanthai? <a href="registration.html" class="link">Create an account</a></p>
+      <p class="switch">New to UyirSanthai? <a href="/html/registration.html" class="link">Create an account</a></p>
     </section>
   </main>
 
   <footer class="site-footer">
     <div>
-      <a href="index.html" class="logo">Uyir<span>Santhai</span></a>
+      <a href="../index.html" class="logo">Uyir<span>Santhai</span></a>
       <p>All animals are straight from the farm to your family.</p>
     </div>
     <p class="copy">© 2026 UyirSanthai.</p>
   </footer>
-  <script src="login.js"></script>
+  <script src="/js/login.js"></script>
 </body>
-
 </html>
