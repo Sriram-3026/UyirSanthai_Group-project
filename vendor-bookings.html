@@ -1,16 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Booking Requests | UyirSanthai</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Baloo+Thambi+2:wght@700&family=Mukta+Malar:wght@400;600;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Baloo+Thambi+2:wght@700&family=Mukta+Malar:wght@400;600;700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="/css/product.css">
   <link rel="stylesheet" href="/css/vendor.css">
   <link rel="stylesheet" href="/css/style.css">
 </head>
+
 <body>
 
   <header class="site-header">
@@ -26,10 +30,22 @@
     </div>
 
     <section class="stats" aria-label="Summary">
-      <div class="stat"><p>Total requests</p><h2 id="cTotal">0</h2></div>
-      <div class="stat"><p>Pending</p><h2 id="cPending">0</h2></div>
-      <div class="stat"><p>Accepted</p><h2 id="cAccepted">0</h2></div>
-      <div class="stat"><p>Declined</p><h2 id="cDeclined">0</h2></div>
+      <div class="stat">
+        <p>Total requests</p>
+        <h2 id="cTotal">0</h2>
+      </div>
+      <div class="stat">
+        <p>Pending</p>
+        <h2 id="cPending">0</h2>
+      </div>
+      <div class="stat">
+        <p>Accepted</p>
+        <h2 id="cAccepted">0</h2>
+      </div>
+      <div class="stat">
+        <p>Declined</p>
+        <h2 id="cDeclined">0</h2>
+      </div>
     </section>
 
     <section class="panel" aria-labelledby="custTitle">
@@ -50,7 +66,16 @@
       <div class="table-wrap">
         <table class="v-table" id="reqTable">
           <thead>
-            <tr><th>Customer</th><th>Animal</th><th>Qty</th><th>Pickup date</th><th>Total</th><th>Requested</th><th>Status</th><th>Actions</th></tr>
+            <tr>
+              <th>Customer</th>
+              <th>Animal</th>
+              <th>Qty</th>
+              <th>Pickup date</th>
+              <th>Total</th>
+              <th>Requested</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
           </thead>
           <tbody id="reqBody"></tbody>
         </table>
@@ -62,11 +87,14 @@
   </main>
 
   <footer class="site-footer">
-    <div><a href="index.html" class="logo">Uyir<span>Santhai</span></a><p>Farm animals straight from the farmer to your family.</p></div>
+    <div><a href="index.html" class="logo">Uyir<span>Santhai</span></a>
+      <p>Farm animals straight from the farmer to your family.</p>
+    </div>
     <p class="copy">© 2026 UyirSanthai. All rights reserved.</p>
   </footer>
 
   <script src="/js/vendor-common.js" defer></script>
   <script src="/js/vendor-bookings.js" defer></script>
 </body>
+
 </html>

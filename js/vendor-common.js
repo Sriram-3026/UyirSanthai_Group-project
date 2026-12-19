@@ -100,8 +100,10 @@
   function notify(to, type, bookingId, text) {
     try {
       var notes = list(KEYS.notes);
-      notes.push({ id: 'N' + Date.now().toString(36).toUpperCase(), to: to, type: type, bookingId: bookingId,
-        text: text, read: false, createdAt: new Date().toISOString() });
+      notes.push({
+        id: 'N' + Date.now().toString(36).toUpperCase(), to: to, type: type, bookingId: bookingId,
+        text: text, read: false, createdAt: new Date().toISOString()
+      });
       save(KEYS.notes, notes);
     } catch (e) { /* the booking itself matters more than the notification */ }
   }
@@ -152,7 +154,7 @@
     if (!nav) return;
     nav.textContent = '';
     [['Dashboard', 'vendor-dashboard.html'], ['Products', 'product.html'], ['Add animal', 'add-animal.html'],
-      ['Booking requests', 'vendor-bookings.html'], ['Profile', 'profile.html']].forEach(function (p) {
+    ['Booking requests', 'vendor-bookings.html'], ['Profile', 'profile.html']].forEach(function (p) {
       var a = link(p[0], p[1], p[1] === active ? 'active' : '');
       if (p[1] === active) a.setAttribute('aria-current', 'page');
       if (p[1] === 'vendor-bookings.html') { badgeEl = el('span', 'nav-badge'); a.appendChild(badgeEl); }

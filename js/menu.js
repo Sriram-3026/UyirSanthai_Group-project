@@ -21,3 +21,4 @@ if (searchForm) {
     window.location.href = 'pages/animals.html?' + params.toString();
   });
 }
+

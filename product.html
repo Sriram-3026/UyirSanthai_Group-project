@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,11 +8,14 @@
   <title>Products | UyirSanthai</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Baloo+Thambi+2:wght@700&family=Mukta+Malar:wght@400;600;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Baloo+Thambi+2:wght@700&family=Mukta+Malar:wght@400;600;700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="/css/product.css">
   <link rel="stylesheet" href="/css/product-modal.css">
   <link rel="stylesheet" href="/css/style.css">
 </head>
+
 <body>
 
   <header class="site-header">
@@ -34,19 +38,27 @@
       <h2 id="catTitle">Shop by category</h2>
       <div class="category-container">
         <button type="button" class="category-card" data-filter="goat" aria-pressed="false">
-          <img src="https://images.pexels.com/photos/144240/goat-lamb-little-grass-144240.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=300" width="300" height="200" alt="" loading="lazy" decoding="async">
+          <img
+            src="https://images.pexels.com/photos/144240/goat-lamb-little-grass-144240.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=300"
+            width="300" height="200" alt="" loading="lazy" decoding="async">
           <h3>Goat</h3>
         </button>
         <button type="button" class="category-card" data-filter="cow" aria-pressed="false">
-          <img src="https://images.pexels.com/photos/422218/pexels-photo-422218.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=300" width="300" height="200" alt="" loading="lazy" decoding="async">
+          <img
+            src="https://images.pexels.com/photos/422218/pexels-photo-422218.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=300"
+            width="300" height="200" alt="" loading="lazy" decoding="async">
           <h3>Cow</h3>
         </button>
         <button type="button" class="category-card" data-filter="quail" aria-pressed="false">
-          <img src="https://images.pexels.com/photos/30752568/pexels-photo-30752568.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=300" width="300" height="200" alt="" loading="lazy" decoding="async">
+          <img
+            src="https://images.pexels.com/photos/30752568/pexels-photo-30752568.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=300"
+            width="300" height="200" alt="" loading="lazy" decoding="async">
           <h3>Quail</h3>
         </button>
         <button type="button" class="category-card" data-filter="chicken" aria-pressed="false">
-          <img src="https://images.pexels.com/photos/1769279/pexels-photo-1769279.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=300" width="300" height="200" alt="" loading="lazy" decoding="async">
+          <img
+            src="https://images.pexels.com/photos/1769279/pexels-photo-1769279.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=300"
+            width="300" height="200" alt="" loading="lazy" decoding="async">
           <h3>Chicken</h3>
         </button>
       </div>
@@ -59,7 +71,9 @@
       </div>
       <div class="filter-box">
         <label for="locationSelect">Location</label>
-        <select id="locationSelect"><option value="">All locations</option></select>
+        <select id="locationSelect">
+          <option value="">All locations</option>
+        </select>
       </div>
       <button type="button" class="btn btn-outline" id="clearBtn">Clear filters</button>
     </section>
@@ -121,10 +135,22 @@
             </div>
 
             <dl class="bill">
-              <div><dt>Price</dt><dd id="sBase"></dd></div>
-              <div><dt>Total</dt><dd id="sTotal"></dd></div>
-              <div class="hl"><dt>Advance (20%)</dt><dd id="sAdvance"></dd></div>
-              <div><dt>Balance at pickup</dt><dd id="sBalance"></dd></div>
+              <div>
+                <dt>Price</dt>
+                <dd id="sBase"></dd>
+              </div>
+              <div>
+                <dt>Total</dt>
+                <dd id="sTotal"></dd>
+              </div>
+              <div class="hl">
+                <dt>Advance (20%)</dt>
+                <dd id="sAdvance"></dd>
+              </div>
+              <div>
+                <dt>Balance at pickup</dt>
+                <dd id="sBalance"></dd>
+              </div>
             </dl>
 
             <p class="msg" id="bookMsg" role="alert" aria-live="polite"></p>
@@ -157,10 +183,13 @@
   </div>
 
   <footer class="site-footer">
-    <div><a href="index.html" class="logo">Uyir<span>Santhai</span></a><p>Farm animals straight from the farmer to your family.</p></div>
+    <div><a href="index.html" class="logo">Uyir<span>Santhai</span></a>
+      <p>Farm animals straight from the farmer to your family.</p>
+    </div>
     <p class="copy">© 2026 UyirSanthai. All rights reserved.</p>
   </footer>
 
   <script src="/js/product.js" defer></script>
 </body>
+
 </html>
