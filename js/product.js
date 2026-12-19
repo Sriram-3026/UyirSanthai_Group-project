@@ -28,8 +28,10 @@
 
   // ---------- Default animals (written to localStorage once) ----------
   function a(id, category, name, weight, location, price, unit, min, max, vendor, place, phone, about, image) {
-    return { id: id, category: category, name: name, weight: weight, location: location, price: price, unit: unit,
-      min: min, max: max, vendor: vendor, vendorPlace: place, phone: phone, about: about, image: image };
+    return {
+      id: id, category: category, name: name, weight: weight, location: location, price: price, unit: unit,
+      min: min, max: max, vendor: vendor, vendorPlace: place, phone: phone, about: about, image: image
+    };
   }
   var SEED = [
     a('seed-goat-1', 'goat', 'Jamunapari Goat', '35–40 kg', 'Erode', 18000, 'per animal', 1, 5, 'Murugan', 'Perundurai, Erode', '+91 98430 12345', 'Healthy Jamunapari goat, fully vaccinated and raised on natural fodder.', IMG.goat1),
@@ -201,8 +203,10 @@
   var sections = [];
   var activeCategory = '';
 
-  var TITLES = { goat: 'Available Goats', cow: 'Available Cows', quail: 'Available Quail', chicken: 'Available Chickens',
-    sheep: 'Available Sheep', duck: 'Available Ducks', rabbit: 'Available Rabbits', other: 'Other animals' };
+  var TITLES = {
+    goat: 'Available Goats', cow: 'Available Cows', quail: 'Available Quail', chicken: 'Available Chickens',
+    sheep: 'Available Sheep', duck: 'Available Ducks', rabbit: 'Available Rabbits', other: 'Other animals'
+  };
   function sectionTitle(cat) { return TITLES[cat] || 'Available ' + title(cat); }
 
   function title(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
@@ -293,8 +297,8 @@
     items.forEach(function (it) {
       var an = it.animal;
       var ok = (!activeCategory || an.category === activeCategory) &&
-               (!loc || an.location === loc) &&
-               (!q || an.name.toLowerCase().indexOf(q) !== -1);
+        (!loc || an.location === loc) &&
+        (!q || an.name.toLowerCase().indexOf(q) !== -1);
       it.el.hidden = !ok;
       if (ok) { shown++; visible.add(it.section); }
     });

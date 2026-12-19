@@ -148,13 +148,13 @@
 }
 
 .btn-danger {
-  background: transparent;
-  color: #b3261e;
-  border-color: #b3261e;
+    background: transparent;
+    color: #b3261e;
+    border-color: #b3261e;
 }
 
 .btn-danger:hover {
-  background: #fdecea;
+    background: #fdecea;
 }
 
 @media (max-width: 420px) {

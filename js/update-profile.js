@@ -40,11 +40,11 @@
   const form = document.getElementById('profileForm');
   const msg = document.getElementById('formMsg');
 
-  const districts = ['Chennai','Coimbatore','Madurai','Tiruchirappalli','Salem','Tirunelveli','Erode','Vellore',
-    'Thanjavur','Tiruppur','Dindigul','Kanchipuram','Chengalpattu','Tiruvallur','Namakkal','Karur','Krishnagiri',
-    'Dharmapuri','Theni','Virudhunagar','Ramanathapuram','Thoothukudi','Kanyakumari','Nagapattinam','Cuddalore',
-    'Villupuram','Sivaganga','Pudukkottai','Perambalur','Ariyalur','Tiruvannamalai','The Nilgiris','Tenkasi',
-    'Ranipet','Tirupathur','Kallakurichi','Mayiladuthurai','Tiruvarur'];
+  const districts = ['Chennai', 'Coimbatore', 'Madurai', 'Tiruchirappalli', 'Salem', 'Tirunelveli', 'Erode', 'Vellore',
+    'Thanjavur', 'Tiruppur', 'Dindigul', 'Kanchipuram', 'Chengalpattu', 'Tiruvallur', 'Namakkal', 'Karur', 'Krishnagiri',
+    'Dharmapuri', 'Theni', 'Virudhunagar', 'Ramanathapuram', 'Thoothukudi', 'Kanyakumari', 'Nagapattinam', 'Cuddalore',
+    'Villupuram', 'Sivaganga', 'Pudukkottai', 'Perambalur', 'Ariyalur', 'Tiruvannamalai', 'The Nilgiris', 'Tenkasi',
+    'Ranipet', 'Tirupathur', 'Kallakurichi', 'Mayiladuthurai', 'Tiruvarur'];
   const list = document.getElementById('districts');
   districts.forEach(d => { const o = document.createElement('option'); o.value = d; list.appendChild(o); });
 
@@ -95,8 +95,8 @@
 
   const rules = {
     username: (v) => /^[A-Z][a-z0-9_]{3,19}$/.test(v) ? '' : 'Start with a capital letter, then small letters, numbers or underscore (4 to 20 characters).',
-    phone:    (v) => /^[6-9]\d{9}$/.test(v) ? '' : 'Enter a valid 10-digit mobile number.',
-    email:    (v) => /^[A-Za-z0-9._%+-]+@gmail\.com$/i.test(v) ? '' : 'Enter a valid Gmail ID, like name@gmail.com.',
+    phone: (v) => /^[6-9]\d{9}$/.test(v) ? '' : 'Enter a valid 10-digit mobile number.',
+    email: (v) => /^[A-Za-z0-9._%+-]+@gmail\.com$/i.test(v) ? '' : 'Enter a valid Gmail ID, like name@gmail.com.',
     location: (v) => v.length >= 3 ? '' : 'Enter your city or district.'
   };
 
@@ -224,8 +224,8 @@
           items.forEach(item => {
             if (item.customer === oldUsername) { item.customer = updated.username; touched = true; }
             if (item.vendor === oldUsername) { item.vendor = updated.username; touched = true; }
-          if (item.vendorId === oldUsername) { item.vendorId = updated.username; touched = true; }
-          if (item.to === oldUsername) { item.to = updated.username; touched = true; }
+            if (item.vendorId === oldUsername) { item.vendorId = updated.username; touched = true; }
+            if (item.to === oldUsername) { item.to = updated.username; touched = true; }
           });
           if (touched) localStorage.setItem(key, JSON.stringify(items));
         });
