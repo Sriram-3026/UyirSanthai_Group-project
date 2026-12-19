@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Buy farm animals directly from farmers at UyirSanthai.">
+  <title>Products | UyirSanthai</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+Thambi+2:wght@700&family=Mukta+Malar:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/product.css">
+  <link rel="stylesheet" href="/css/product-modal.css">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="index.html" class="logo">Uyir<span>Santhai</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main navigation">
+      <a href="login.html" class="btn btn-outline">Login</a>
+      <a href="registration.html" class="btn btn-primary">Register</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-intro">
+      <p class="eyebrow">உயிர் சந்தை</p>
+      <h1>Farm animals, straight from the farmer</h1>
+      <p>Pick an animal, check the details, and book it with a small advance.</p>
+    </section>
+
+    <section class="categories" aria-labelledby="catTitle">
+      <h2 id="catTitle">Shop by category</h2>
+      <div class="category-container">
+        <button type="button" class="category-card" data-filter="goat" aria-pressed="false">
+          <img src="https://images.pexels.com/photos/144240/goat-lamb-little-grass-144240.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=300" width="300" height="200" alt="" loading="lazy" decoding="async">
+          <h3>Goat</h3>
+        </button>
+        <button type="button" class="category-card" data-filter="cow" aria-pressed="false">
+          <img src="https://images.pexels.com/photos/422218/pexels-photo-422218.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=300" width="300" height="200" alt="" loading="lazy" decoding="async">
+          <h3>Cow</h3>
+        </button>
+        <button type="button" class="category-card" data-filter="quail" aria-pressed="false">
+          <img src="https://images.pexels.com/photos/30752568/pexels-photo-30752568.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=300" width="300" height="200" alt="" loading="lazy" decoding="async">
+          <h3>Quail</h3>
+        </button>
+        <button type="button" class="category-card" data-filter="chicken" aria-pressed="false">
+          <img src="https://images.pexels.com/photos/1769279/pexels-photo-1769279.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=300" width="300" height="200" alt="" loading="lazy" decoding="async">
+          <h3>Chicken</h3>
+        </button>
+      </div>
+    </section>
+
+    <section class="filters" aria-label="Search and filter">
+      <div class="filter-box">
+        <label for="searchInput">Search</label>
+        <input id="searchInput" type="search" placeholder="Name, like Gir or Kadaknath" autocomplete="off">
+      </div>
+      <div class="filter-box">
+        <label for="locationSelect">Location</label>
+        <select id="locationSelect"><option value="">All locations</option></select>
+      </div>
+      <button type="button" class="btn btn-outline" id="clearBtn">Clear filters</button>
+    </section>
+    <p class="results-note" id="resultsNote" role="status" aria-live="polite"></p>
+
+    <!-- product.js builds the sections and cards here from localStorage -->
+    <div id="productList"></div>
+    <p class="empty-state" id="emptyState" hidden>No animals match your filters. Try clearing them.</p>
+  </main>
+
+  <div class="modal-overlay" id="modal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="mName" tabindex="-1">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close details">&times;</button>
+
+      <!-- View 1: animal details + booking form -->
+      <div id="detailView">
+        <div class="modal-hero">
+          <img id="mImg" src="" alt="" width="480" height="240">
+          <span class="badge" id="mCategory"></span>
+        </div>
+        <div class="modal-body">
+          <div class="title-row">
+            <h3 id="mName"></h3>
+            <p class="modal-price"><span id="mPrice"></span><small id="mUnit"></small></p>
+          </div>
+          <p class="about" id="mAbout"></p>
+
+          <ul class="facts">
+            <li><span>Weight</span><strong id="mWeight"></strong></li>
+            <li><span>Location</span><strong id="mLocation"></strong></li>
+            <li><span>You can order</span><strong id="mLimit"></strong></li>
+          </ul>
+
+          <div class="vendor-box">
+            <div class="avatar" id="mAvatar" aria-hidden="true"></div>
+            <div class="vendor-info">
+              <strong id="mVendor"></strong>
+              <span id="mVendorPlace"></span>
+              <span id="mPhone"></span>
+            </div>
+          </div>
+
+          <h4>Book this animal</h4>
+          <p class="notice" id="bookNotice" hidden></p>
+          <form id="bookForm" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="qty">Quantity</label>
+                <div class="stepper">
+                  <button type="button" id="qtyMinus" aria-label="Decrease quantity">&minus;</button>
+                  <input id="qty" type="number" value="1" min="1" inputmode="numeric" required>
+                  <button type="button" id="qtyPlus" aria-label="Increase quantity">+</button>
+                </div>
+              </div>
+              <div class="field">
+                <label for="pickup">Pickup date</label>
+                <input id="pickup" type="date" required>
+              </div>
+            </div>
+
+            <dl class="bill">
+              <div><dt>Price</dt><dd id="sBase"></dd></div>
+              <div><dt>Total</dt><dd id="sTotal"></dd></div>
+              <div class="hl"><dt>Advance (20%)</dt><dd id="sAdvance"></dd></div>
+              <div><dt>Balance at pickup</dt><dd id="sBalance"></dd></div>
+            </dl>
+
+            <p class="msg" id="bookMsg" role="alert" aria-live="polite"></p>
+            <button type="submit" class="btn btn-primary full" id="bookBtn">Send booking request</button>
+            <p class="fine">The vendor will review your request and confirm it.</p>
+          </form>
+        </div>
+      </div>
+
+      <!-- View 2: shown after the request is sent -->
+      <div class="success" id="successView" role="status" hidden>
+        <div class="tick" aria-hidden="true">&#10003;</div>
+        <h3 id="okTitle" tabindex="-1">Booking request sent to vendor</h3>
+        <p class="ok-sub" id="okSub"></p>
+        <ul class="facts ok-facts">
+          <li><span>Booking ID</span><strong id="okId"></strong></li>
+          <li><span>Status</span><strong>Pending</strong></li>
+          <li><span>Quantity</span><strong id="okQty"></strong></li>
+          <li><span>Pickup date</span><strong id="okPickup"></strong></li>
+          <li><span>Total</span><strong id="okTotal"></strong></li>
+          <li><span>Advance (20%)</span><strong id="okAdvance"></strong></li>
+        </ul>
+        <p class="ok-note">You will see the vendor's reply (accepted or declined) in My bookings.</p>
+        <div class="ok-actions">
+          <a class="btn btn-primary" href="my-bookings.html">View my bookings</a>
+          <button type="button" class="btn btn-outline" id="okClose">Continue shopping</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div><a href="index.html" class="logo">Uyir<span>Santhai</span></a><p>Farm animals straight from the farmer to your family.</p></div>
+    <p class="copy">© 2026 UyirSanthai. All rights reserved.</p>
+  </footer>
+
+  <script src="/js/product.js" defer></script>
+</body>
+</html>

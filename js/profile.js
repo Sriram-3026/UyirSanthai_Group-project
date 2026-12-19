@@ -11,6 +11,16 @@
       catch { return []; }
     }
 
+    // Logout button on this page (previously wired up by customer-dashboard.js)
+    const logoutBtn = document.getElementById('logoutBtn');
+    if (logoutBtn) {
+      logoutBtn.addEventListener('click', () => {
+        sessionStorage.removeItem(SESSION_KEY);
+        localStorage.removeItem(SESSION_KEY);
+        window.location.replace('login.html');
+      });
+    }
+
     let session = null;
     try {
       session = JSON.parse(sessionStorage.getItem(SESSION_KEY) || localStorage.getItem(SESSION_KEY));

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vendor Dashboard | UyirSanthai</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+Thambi+2:wght@700&family=Mukta+Malar:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/product.css">
+  <link rel="stylesheet" href="/css/vendor.css">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="index.html" class="logo">Uyir<span>Santhai</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main navigation"></nav>
+  </header>
+
+  <main class="v-wrap">
+    <section class="welcome">
+      <div>
+        <p class="label">வணக்கம்</p>
+        <h1>Welcome, <span id="vendorName">Vendor</span>!</h1>
+        <p class="sub">Manage your animals and customer booking requests.</p>
+      </div>
+      <a href="add-animal.html" class="btn btn-gold">+ Add new animal</a>
+    </section>
+
+    <section class="stats" aria-label="Summary">
+      <div class="stat"><p>Live listings</p><h2 id="statLive">0</h2></div>
+      <div class="stat"><p>Pending requests</p><h2 id="statPending">0</h2></div>
+      <div class="stat"><p>Accepted bookings</p><h2 id="statAccepted">0</h2></div>
+      <div class="stat"><p>Live listing value</p><h2 id="statValue">₹0</h2></div>
+    </section>
+
+    <section class="panel" id="requests" aria-labelledby="reqTitle">
+      <div class="panel-head">
+        <div>
+          <h2 id="reqTitle">New booking requests</h2>
+          <p>Customers waiting for your reply.</p>
+        </div>
+      </div>
+      <ul class="mini-list" id="pendingList"></ul>
+      <p class="bk-empty" id="pendingEmpty" hidden>No pending requests right now.</p>
+      <a class="panel-link" id="pendingMore" href="vendor-bookings.html" hidden>View and answer all requests &rarr;</a>
+    </section>
+
+    <section class="panel" id="listings" aria-labelledby="listTitle">
+      <div class="panel-head">
+        <div>
+          <h2 id="listTitle">My listings</h2>
+          <p>These animals are shown to customers on the product page.</p>
+        </div>
+        <span class="pill" id="listCount">0 listings</span>
+      </div>
+      <div class="table-wrap">
+        <table class="v-table">
+          <thead>
+            <tr><th>Animal</th><th>Price</th><th>In stock</th><th>Location</th><th>Status</th><th>Actions</th></tr>
+          </thead>
+          <tbody id="listingTable"></tbody>
+        </table>
+      </div>
+      <div class="bk-empty" id="listEmpty" hidden>
+        <p>You have not added any animals yet.</p>
+        <a class="btn btn-primary" href="add-animal.html">Add your first animal</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div><a href="index.html" class="logo">Uyir<span>Santhai</span></a><p>Farm animals straight from the farmer to your family.</p></div>
+    <p class="copy">© 2026 UyirSanthai. All rights reserved.</p>
+  </footer>
+
+  <script src="/js/vendor-common.js" defer></script>
+  <script src="/js/vendor-dashboard.js" defer></script>
+</body>
+</html>
