@@ -32,8 +32,12 @@ const pw = document.getElementById('password');
 const toggle = document.getElementById('togglePw');
 
 // Message after registration
-if (new URLSearchParams(window.location.search).get('registered') === '1') {
+const params = new URLSearchParams(window.location.search);
+if (params.get('registered') === '1') {
   msg.textContent = 'Account created. Please login.';
+  msg.className = 'msg ok';
+} else if (params.get('reset') === '1') {
+  msg.textContent = 'Password changed. Please login with your new password.';
   msg.className = 'msg ok';
 }
 

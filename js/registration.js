@@ -31,10 +31,10 @@ toggle.addEventListener('click', () => {
 
 const rules = {
   username: (v) => /^[A-Z][a-z0-9_]{3,19}$/.test(v) ? '' : 'Start with a capital letter, then small letters, numbers or underscore (4 to 20 characters).',
-  email:    (v) => /^[A-Za-z0-9._%+-]+@gmail\.com$/i.test(v) ? '' : 'Enter a valid Gmail ID, like name@gmail.com.',
+  email: (v) => /^[A-Za-z0-9._%+-]+@gmail\.com$/i.test(v) ? '' : 'Enter a valid Gmail ID, like name@gmail.com.',
   location: (v) => v.length >= 3 ? '' : 'Enter your city or district.',
   password: (v) => /^(?=.*[A-Za-z])(?=.*\d).{8,}$/.test(v) ? '' : 'Use at least 8 characters with a letter and a number.',
-  confirm:  (v) => v === form.password.value ? '' : 'Passwords do not match.'
+  confirm: (v) => v === form.password.value ? '' : 'Passwords do not match.'
 };
 
 const errIds = {
