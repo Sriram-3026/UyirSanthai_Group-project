@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Animal | UyirSanthai</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+Thambi+2:wght@700&family=Mukta+Malar:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/product.css">
+  <link rel="stylesheet" href="/css/vendor.css">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="index.html" class="logo">Uyir<span>Santhai</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main navigation"></nav>
+  </header>
+
+  <main class="v-wrap">
+    <div class="page-title">
+      <h1 id="formTitle">Add new animal</h1>
+      <p>Fill in the details. Customers will see this on the product page.</p>
+    </div>
+
+    <section class="panel">
+      <form id="listingForm" novalidate>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="animalName">Animal name</label>
+            <input id="animalName" type="text" placeholder="Example: Tellicherry Goat" maxlength="60" required>
+          </div>
+          <div class="form-group">
+            <label for="category">Category</label>
+            <select id="category" required>
+              <option value="">Select category</option>
+              <option value="goat">Goat</option>
+              <option value="cow">Cow</option>
+              <option value="chicken">Chicken</option>
+              <option value="quail">Quail</option>
+              <option value="sheep">Sheep</option>
+              <option value="duck">Duck</option>
+              <option value="rabbit">Rabbit</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="price">Price (₹)</label>
+            <input id="price" type="number" min="1" step="1" inputmode="numeric" placeholder="Price of one" required>
+          </div>
+          <div class="form-group">
+            <label for="unit">Price is</label>
+            <select id="unit">
+              <option value="per animal">per animal</option>
+              <option value="per bird">per bird</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="quantity">Quantity available</label>
+            <input id="quantity" type="number" min="1" step="1" inputmode="numeric" placeholder="How many are in stock" required>
+          </div>
+          <div class="form-group">
+            <label for="minOrder">Minimum order</label>
+            <input id="minOrder" type="number" min="1" step="1" inputmode="numeric" value="1" required>
+            <span class="hint">Example: 20 for quail sold in lots.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="weight">Weight</label>
+            <input id="weight" type="text" placeholder="Example: 30–35 kg" maxlength="30">
+          </div>
+          <div class="form-group">
+            <label for="phone">Contact phone</label>
+            <input id="phone" type="tel" placeholder="+91 98765 43210" inputmode="tel" required>
+          </div>
+
+          <div class="form-group">
+            <label for="location">District</label>
+            <input id="location" type="text" placeholder="Example: Erode" maxlength="40" required>
+          </div>
+          <div class="form-group">
+            <label for="area">Village / town (optional)</label>
+            <input id="area" type="text" placeholder="Example: Perundurai" maxlength="40">
+          </div>
+
+          <div class="form-group wide">
+            <label for="description">Description</label>
+            <textarea id="description" maxlength="300" placeholder="Health, vaccination, feed, breed details..."></textarea>
+          </div>
+
+          <div class="form-group wide">
+            <label for="animalImage">Photos</label>
+            <input id="animalImage" type="file" accept="image/jpeg,image/png,image/webp" multiple>
+            <span class="hint" id="imgHint">Up to 3 photos (JPG, PNG or WEBP). They are resized automatically.</span>
+            <div class="thumbs" id="thumbs"></div>
+          </div>
+        </div>
+
+        <p class="form-msg" id="formMsg" role="alert" aria-live="polite"></p>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-gold" id="submitBtn">Add animal</button>
+          <a href="vendor-dashboard.html" class="btn btn-outline">Cancel</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div><a href="index.html" class="logo">Uyir<span>Santhai</span></a><p>Farm animals straight from the farmer to your family.</p></div>
+    <p class="copy">© 2026 UyirSanthai. All rights reserved.</p>
+  </footer>
+
+  <script src="/js/vendor-common.js" defer></script>
+  <script src="/js/add-animal.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,264 @@
+
+.btn-primary {
+  background: var(--leaf);
+  border-color: var(--leaf);
+  color: var(--white);
+}
+
+.btn-primary:hover {
+  background: var(--leaf-dark);
+  border-color: var(--leaf-dark);
+}
+
+.btn:disabled,
+.btn[disabled] {
+  opacity: .5;
+  cursor: not-allowed
+}
+
+/* Header nav: active link + logout button */
+.nav a.active {
+  color: var(--leaf);
+  border-bottom: 3px solid var(--gold)
+}
+
+.nav button.btn {
+  font-family: 'Mukta Malar', sans-serif
+}
+
+/* Page layout */
+.profile {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 40px 6% 64px
+}
+
+/* Top section: avatar + name */
+.profile-head {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 28px
+}
+
+.avatar {
+  flex: 0 0 auto;
+  width: 72px;
+  height: 72px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--leaf);
+  color: var(--gold);
+  font: 700 2rem 'Baloo Thambi 2', sans-serif;
+  text-transform: uppercase;
+  border: 3px solid var(--gold)
+}
+
+.profile-head h1 {
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+  color: var(--leaf-dark);
+  margin-bottom: 6px;
+  word-break: break-word
+}
+
+.role-badge {
+  display: inline-block;
+  padding: 2px 14px;
+  border-radius: 999px;
+  background: var(--mist);
+  border: 1px solid var(--line);
+  color: var(--leaf);
+  font-size: .9rem;
+  font-weight: 600
+}
+
+/* Card */
+.profile-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--gold);
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 6px 20px rgba(21, 56, 40, .06)
+}
+
+.profile-card h2 {
+  font-size: 1.6rem;
+  color: var(--leaf-dark);
+  margin-bottom: 20px
+}
+
+.sub-title {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+  color: var(--leaf-dark)
+}
+
+/* Form grid */
+.two-col {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px 24px;
+  margin-top: 16px
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0
+}
+
+.field label {
+  font-weight: 600;
+  color: var(--ink)
+}
+
+.field input {
+  width: 100%;
+  min-height: 46px;
+  padding: 0 14px;
+  border: 2px solid var(--line);
+  border-radius: 8px;
+  background: var(--white);
+  color: var(--ink);
+  font: 400 1rem 'Mukta Malar', sans-serif
+}
+
+.field input::placeholder {
+  color: #7d8c88
+}
+
+.field input:hover {
+  border-color: #b8c5bd
+}
+
+.field input:focus {
+  outline: none;
+  border-color: var(--leaf);
+  box-shadow: 0 0 0 3px rgba(242, 176, 30, .45)
+}
+
+.field input[aria-invalid="true"],
+.field input.invalid {
+  border-color: #b3261e
+}
+
+.field input.valid {
+  border-color: var(--leaf)
+}
+
+.hint {
+  color: var(--muted);
+  font-size: .88rem;
+  line-height: 1.4
+}
+
+p.hint {
+  margin: 6px 0 0
+}
+
+.field-error {
+  color: #b3261e;
+  font-size: .88rem;
+  font-weight: 600;
+  min-height: 0
+}
+
+.field-error:empty {
+  display: none
+}
+
+/* Password show/hide */
+.pw {
+  position: relative
+}
+
+.pw input {
+  padding-right: 76px
+}
+
+.pw button {
+  position: absolute;
+  top: 50%;
+  right: 6px;
+  transform: translateY(-50%);
+  min-height: 34px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--mist);
+  color: var(--leaf);
+  font: 600 .9rem 'Mukta Malar', sans-serif;
+  cursor: pointer
+}
+
+.pw button:hover {
+  background: var(--line)
+}
+
+/* Message (success / error) */
+.msg {
+  margin: 20px 0 0;
+  font-weight: 600
+}
+
+.msg:empty {
+  display: none
+}
+
+.msg.success,
+.msg.ok {
+  padding: 12px 16px;
+  border-radius: 8px;
+  background: #e6f4ea;
+  color: #14532d;
+  border: 1px solid #b7dfc3
+}
+
+.msg.error {
+  padding: 12px 16px;
+  border-radius: 8px;
+  background: #fdecea;
+  color: #b3261e;
+  border: 1px solid #f3c2bd
+}
+
+/* Buttons row */
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px
+}
+
+/* Mobile */
+@media (max-width:620px) {
+  .profile {
+    padding: 28px 5% 48px
+  }
+
+  .profile-head {
+    gap: 14px
+  }
+
+  .avatar {
+    width: 60px;
+    height: 60px;
+    font-size: 1.6rem
+  }
+
+  .profile-card {
+    padding: 22px 18px
+  }
+
+  .two-col {
+    grid-template-columns: 1fr
+  }
+
+  .actions .btn {
+    flex: 1 1 100%
+  }
+}

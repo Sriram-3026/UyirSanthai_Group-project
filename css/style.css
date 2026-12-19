@@ -54,6 +54,10 @@ a {
   outline-offset: 2px
 }
 
+section[id] {
+  scroll-margin-top: 80px
+}
+
 /* Buttons */
 .btn {
   display: inline-flex;
@@ -128,15 +132,14 @@ a {
 
 .menu-btn {
   display: none;
-  text-decoration: none;
   min-height: 44px;
-  padding: 10px;
+  padding: 10px 16px;
   border: 2px solid var(--leaf);
-  
   background: none;
   border-radius: 8px;
   font: 600 1rem 'Mukta Malar', sans-serif;
-  color: var(--leaf)
+  color: var(--leaf);
+  cursor: pointer
 }
 
 /* Hero */
@@ -168,9 +171,14 @@ a {
 }
 
 .hero-img {
-  width: 500px;
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  min-height: 240px;
+  object-fit: cover;
   border-radius: 16px;
-  background: #c9d6cc url('../images/hero-goat.jpg') center/cover no-repeat
+  background: #c9d6cc
 }
 
 /* Sections */
@@ -271,14 +279,14 @@ a {
 }
 
 /* Mobile */
-@media (max-width:820px) {
+@media (max-width:620px) {
   .hero {
     grid-template-columns: 1fr;
     padding: 40px 6%
   }
 
   .hero-img {
-    min-height: 240px;
+    max-width: 100%;
     order: -1
   }
 
@@ -307,6 +315,10 @@ a {
   .nav a {
     padding: 12px 0
   }
+
+  .nav .btn {
+    margin-top: 8px
+  }
 }
 
 @media (prefers-reduced-motion:reduce) {
@@ -314,5 +326,3 @@ a {
     scroll-behavior: auto
   }
 }
-
-
